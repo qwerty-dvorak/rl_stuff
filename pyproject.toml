@@ -1,0 +1,23 @@
+[project]
+name = "c4"
+version = "0.1.0"
+description = "An (m,n,k) game environment + perfect-play oracle scaffolding for learning RL from scratch (project #1: Connect 4)."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.1",
+    "pyyaml>=6.0.3",
+    "rich>=15.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = [
+    "slow: end-to-end solves that may take several seconds (deselect with -m 'not slow')",
+]

@@ -1,0 +1,20 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Experiment outputs
+runs/
+*.manifest.json
+
+# Connect 4 opening book (large; download separately, see docs/RESOURCES.md)
+*.book
+
+# OS / editor cruft
+.DS_Store
+*.swp
+
+# Local Claude Code settings
+.claude/settings.local.json
